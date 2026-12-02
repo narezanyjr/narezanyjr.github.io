@@ -696,10 +696,7 @@
     /* ---------- lab ---------- */
 
     .lab {
-      display: grid;
-      grid-template-columns: minmax(0, 1fr) minmax(260px, 0.7fr);
-      gap: 16px;
-      align-items: stretch;
+      display: block;
     }
 
     .lab__list {
@@ -751,44 +748,25 @@
       color: var(--ink-soft);
     }
 
-    .lab__card {
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      padding: 22px;
-      border: var(--border);
-      border-radius: 15px;
-      background: var(--ink);
-      color: var(--paper-2);
-      box-shadow: 7px 7px 0 var(--red);
-    }
-
-    .lab__card h3 {
-      font-family: var(--font-display);
-      font-size: 21px;
-      font-weight: 800;
-      line-height: 1.12;
-      letter-spacing: -0.04em;
-    }
-
-    .lab__card p {
-      margin-top: 10px;
-      font-size: 12px;
-      line-height: 1.65;
-      color: rgba(251, 244, 230, 0.72);
-    }
-
-    .lab__card a {
+    .lab__friend {
       display: inline-flex;
       align-items: center;
-      gap: 6px;
-      margin-top: 18px;
-      font-family: var(--font-mono);
-      font-size: 9px;
-      font-weight: 700;
-      letter-spacing: 0.05em;
-      text-transform: uppercase;
-      color: var(--yellow);
+      gap: 8px;
+      margin-top: 16px;
+      padding-bottom: 3px;
+      border-bottom: 3px solid var(--red);
+      font-family: var(--font-display);
+      font-size: clamp(1.1rem, 2.4vw, 1.5rem);
+      font-weight: 800;
+      letter-spacing: -0.04em;
+      line-height: 1.2;
+      color: var(--ink);
+      transition: color 0.18s, border-color 0.18s;
+    }
+
+    .lab__friend:hover {
+      color: var(--red-ink);
+      border-color: var(--ink);
     }
 
     /* ---------- about ---------- */
@@ -1163,16 +1141,7 @@
           </div>
         </div>
 
-        <aside class="lab__card reveal">
-          <div>
-            <h3>Есть идея,<br>что нарезать?</h3>
-            <p>
-              Напиши в Telegram — выберем следующее безумное название
-              и соберём за вечер.
-            </p>
-          </div>
-          <a href="https://t.me/narezany" target="_blank" rel="noopener">написать в Telegram ↗</a>
-        </aside>
+        <a class="lab__friend reveal" href="https://t.me/narezany" target="_blank" rel="noopener">написать другу в телеграм!</a>
       </div>
     </section>
 
