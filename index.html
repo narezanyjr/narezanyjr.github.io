@@ -401,6 +401,15 @@
       letter-spacing: -0.08em;
       color: var(--paper-2);
       transform: rotate(-3deg);
+      overflow: hidden;
+      padding: 0;
+    }
+
+    .id-card__avatar img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      border-radius: 50%;
     }
 
     .id-card__name {
@@ -1018,7 +1027,9 @@
             <span>ID · JR-001</span>
             <b>online</b>
           </div>
-          <div class="id-card__avatar" aria-hidden="true">NJR</div>
+          <div class="id-card__avatar" aria-hidden="true">
+            <img src="avatar.jpg" alt="" width="92" height="92" draggable="false">
+          </div>
           <h2 class="id-card__name">Нарезанный Jr</h2>
           <p class="id-card__handle">@narezanyjr</p>
           <p class="id-card__bio">
